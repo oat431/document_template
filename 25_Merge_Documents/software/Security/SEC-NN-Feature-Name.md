@@ -9,6 +9,7 @@ unit_id: "F-[NN]"
 catalog_sections: "§1 feature threats, §2, §6 design review, §7"
 from_tier: 4
 owner_persona: security-engineer
+reviewer_persona: [software-architect]
 reads: [SRS-NN-Feature-Name, SDD-NN-Feature-Name, SEC-00-Overview]
 expands_into: [Security-Requirements-Specification, Secure-Design-Review-Report, Risk-Treatment-Plan, Risk-Assessment-Report-Security, Abuse-Misuse-Cases]
 project_name: "[Project Name]"
@@ -22,7 +23,7 @@ tags: [kit-template, s7, security, feature]
 # SEC-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `SEC-[NN]-[Feature-Name].md` (same NN as the SRS) for **security-sensitive features only**, and list it in [[SEC-00-Overview]].
-> **Owner:** security-engineer · **From tier:** T4
+> **Owner:** [[R12-Security-Engineer|security-engineer]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T4
 > **This file is the complete security analysis for F-[NN].**
 
 | Field | Value |

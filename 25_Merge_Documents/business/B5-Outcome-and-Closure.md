@@ -3,7 +3,8 @@ title: "B5 Outcome and Closure"
 document_type: Kit Template
 kit_chapter: B5
 from_tier: 4
-owner_persona: product-owner
+owner_persona: project-manager
+reviewer_persona: [product-manager]
 reads: [B1-Product-Brief, TR-00-Overview, TR-NN-Release]
 expands_into: [Solution-Performance-Measures, Solution-Performance-Analysis, Solution-Limitation, Recommended-Actions, Lessons-Learned-Register, Verified-Deliverables, Project-Closure-Document, Final-Report, Benefits-Management-Plan]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, b5, outcome, closure]
 
 # B5 · Outcome and Closure — [Project Name]
 
-> **Owner:** product-owner · **From tier:** T4 · **ISO 29110:** Acceptance Record
+> **Owner:** [[R02-Project-Manager|project-manager]] · **Reviewers:** [[R01-Product-Manager|product-manager]] · **From tier:** T4 · **ISO 29110:** Acceptance Record
 > **Reads as:** `product` → outcome review per release or quarter · `client` → acceptance, handover, closure · `internal` → adoption review
 > Add a new dated block under §1–3 at each review. Do not overwrite earlier ones.
 
@@ -32,7 +33,7 @@ tags: [kit-template, b5, outcome, closure]
 
 | Limitation found | Cause | Recommended action | Owner | Tracker link |
 |---|---|---|---|---|
-| [limitation] | [cause] | [action] | [persona] | [URL] |
+| [limitation] | [cause] | [action] | [position] | [URL] |
 
 *Expands into:* [[Solution-Limitation]], [[Recommended-Actions]]
 

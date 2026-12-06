@@ -3,7 +3,8 @@ title: "B2 Project Plan"
 document_type: Kit Template
 kit_chapter: B2
 from_tier: 3
-owner_persona: product-owner
+owner_persona: project-manager
+reviewer_persona: [product-manager]
 reads: [B1-Product-Brief, SRS-00-Overview]
 expands_into: [Project-Management-Plan, Project-Schedule, Milestone-List, RACI-Matrix, Team-Charter, Risk-Register, Risk-Analysis-Results, Cost-Estimates, Basis-of-Estimates, Communications-Management-Plan, Work-Performance-Reports, Quality-Management-Plan, Quality-Metrics, SQAP, Schedule-Forecasts, Cost-Forecasts, Risk-Report, Stakeholder-Engagement-Plan, Resource-Requirements, Risk-Management-Plan, Activity-List, Team-Assignments, Issue-Log, Meeting-Minutes, Work-Performance-Data, Work-Performance-Information]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, b2, project-plan]
 
 # B2 · Project Plan — [Project Name]
 
-> **Owner:** product-owner ⚠️ (no PM persona) · **From tier:** T3 `client` · T4 all (product/internal: §1, §3, §7 only) · T5 all sections
+> **Owner:** [[R02-Project-Manager|project-manager]] · **Reviewers:** [[R01-Product-Manager|product-manager]] · **From tier:** T3 `client` · T4 all (product/internal: §1, §3, §7 only) · T5 all sections
 > **ISO 29110:** Project Plan + Progress Status Record
 > **Rule:** status, issues, meetings and task assignments live in the **tracker**. This file holds the plan and milestone summaries.
 

@@ -6,6 +6,7 @@ kit_file: CON-06
 catalog_sections: "§8"
 from_tier: 4
 owner_persona: devops-engineer
+reviewer_persona: [security-engineer]
 reads: [AGENTS]
 expands_into: [Configuration-Management-Plan]
 project_name: "[Project Name]"
@@ -18,7 +19,7 @@ tags: [kit-template, s4, construction]
 
 # CON-06 · Environments and Configuration — [Project Name]
 
-> **Owner:** devops-engineer · **From tier:** T4 · **Entry:** [[AGENTS]]
+> **Owner:** [[R15-DevOps-Engineer|devops-engineer]] · **Reviewers:** [[R12-Security-Engineer|security-engineer]] · **From tier:** T4 · **Entry:** [[AGENTS]]
 > *Expands into:* [[Configuration-Management-Plan]]
 
 ## 1. Environments

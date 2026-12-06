@@ -8,7 +8,8 @@ kit_unit: release
 unit_id: "[vX.Y.Z]"
 catalog_sections: "§1, §2, §3, §4, §5, §6, §7, §8"
 from_tier: 4
-owner_persona: qa-engineer
+owner_persona: qa-lead
+reviewer_persona: [project-manager]
 reads: [TR-00-Overview, TP-00-Strategy, SRS-00-Overview]
 expands_into: [Test-Report, Test-Completion-Report, Requirements-Traceability-Matrix, Traceability-Matrix-Req-Tests, Defect-Report, UAT-Sign-off, SAST-Report, SCA-Report, Requirements-Verified, Requirements-Validated, Verification-Reports, Validation-Reports, Coverage-Report, Performance-Test-Report, Security-Test-Report, DAST-Report, Penetration-Test-Report]
 project_name: "[Project Name]"
@@ -22,7 +23,7 @@ tags: [kit-template, s6, test-record, release]
 # TR-[NN] · Release [vX.Y.Z] — [Project Name]
 
 > **Copy as** `TR-[NN]-Release-v[X]-[Y]-[Z].md` and list it in [[TR-00-Overview]]. Once the release ships, this file is a record: append corrections, never rewrite it.
-> **Owner:** qa-engineer · **From tier:** T4
+> **Owner:** [[R10-QA-Lead|qa-lead]] · **Reviewers:** [[R02-Project-Manager|project-manager]] · **From tier:** T4
 > **This file is the complete test record for one release.** Raw run logs stay in CI. Link them.
 
 ## 1. Summary

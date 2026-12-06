@@ -5,7 +5,8 @@ kit_chapter: S4
 kit_file: CON-04
 catalog_sections: "§5"
 from_tier: 4
-owner_persona: full-stack-developer
+owner_persona: tech-lead
+reviewer_persona: [qa-lead]
 reads: [AGENTS]
 expands_into: [Code-Review-Records]
 project_name: "[Project Name]"
@@ -18,7 +19,7 @@ tags: [kit-template, s4, construction]
 
 # CON-04 · Code Review — [Project Name]
 
-> **Owner:** full-stack-developer · **From tier:** T4 · **Entry:** [[AGENTS]]
+> **Owner:** [[R06-Tech-Lead|tech-lead]] · **Reviewers:** [[R10-QA-Lead|qa-lead]] · **From tier:** T4 · **Entry:** [[AGENTS]]
 > The review record is the PR itself. This file holds the rules.
 > *Expands into:* [[Code-Review-Records]]
 

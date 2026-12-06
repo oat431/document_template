@@ -3,7 +3,8 @@ title: "B4 Privacy and Compliance"
 document_type: Kit Template
 kit_chapter: B4
 from_tier: 3
-owner_persona: security-engineer
+owner_persona: compliance-officer
+reviewer_persona: [security-engineer]
 reads: [SDD-00-Overview, B3-Agreements]
 expands_into: [Data-Classification-Schema, Records-Retention-Schedule, Data-Retention-Archival-Policy, Regulatory-Compliance-Register, Privacy-Impact-Assessment, Data-Masking-Anonymization-Rules, Compliance-Assessment-Report]
 project_name: "[Project Name]"
@@ -16,9 +17,9 @@ tags: [kit-template, b4, privacy, pdpa, compliance]
 
 # B4 · Privacy and Compliance — [Project Name]
 
-> **Owner:** security-engineer + product-owner · **From tier:** T3 if the system stores personal data (including employee data) · required from T5
+> **Owner:** [[R13-Privacy-and-Compliance-Officer|compliance-officer]] · **Reviewers:** [[R12-Security-Engineer|security-engineer]] · **From tier:** T3 if the system stores personal data (including employee data) · required from T5
 > **Default regime:** Thailand PDPA. Add other regimes in §4 when they apply.
-> ⚠️ §2 has no Layer 1 template yet. Use the vault's PDPA manual as the reference.
+> ⚠️ §2 has no Layer 1 template yet. Use your organization's PDPA guidance (or the PDPC's official guidelines) as the reference.
 
 ## 1. Personal-data inventory and classification
 

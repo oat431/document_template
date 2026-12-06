@@ -5,7 +5,8 @@ kit_chapter: S4
 kit_file: CON-01
 catalog_sections: "§3"
 from_tier: 2
-owner_persona: full-stack-developer
+owner_persona: tech-lead
+reviewer_persona: [software-architect]
 reads: [AGENTS]
 expands_into: [Coding-Standards]
 project_name: "[Project Name]"
@@ -18,7 +19,7 @@ tags: [kit-template, s4, construction]
 
 # CON-01 · Conventions — [Project Name]
 
-> **Owner:** full-stack-developer · **From tier:** T2 · **Entry:** [[AGENTS]]
+> **Owner:** [[R06-Tech-Lead|tech-lead]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T2 · **Entry:** [[AGENTS]]
 > Write only the rules a linter cannot enforce. Everything else goes in the linter config: [path].
 > *Expands into:* [[Coding-Standards]]
 

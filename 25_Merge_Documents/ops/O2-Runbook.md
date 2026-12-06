@@ -3,7 +3,8 @@ title: "O2 Runbook"
 document_type: Kit Template
 kit_chapter: O2
 from_tier: 3
-owner_persona: devops-engineer
+owner_persona: site-reliability-engineer
+reviewer_persona: [devops-engineer]
 reads: [SDD-00-Overview, SRS-00-Overview, B4-Privacy-and-Compliance]
 expands_into: [Operations-Manual-Runbook, Backup-Recovery-Plan, Database-Operational-Runbook, Incident-Management-Process, Incident-Response-Plan, Incident-Problem-Reports, Data-Breach-Response-Plan, Monitoring-Dashboard-Spec, Maintenance-Plan, SLO-SLI-Definitions, SLA, SLA-Compliance-Report, Operational-KPIs-Report, Capacity-Plan, Capacity-Plan-Data, Disaster-Recovery-Plan, High-Availability-DR-Configuration, RCA-Reports]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, o2, runbook, operations]
 
 # O2 · Runbook — [Project Name]
 
-> **Owner:** devops-engineer · **From tier:** T3 · **ISO 29110:** Product Operation Guide + Maintenance Documentation
+> **Owner:** [[R16-Site-Reliability-Engineer|site-reliability-engineer]] · **Reviewers:** [[R15-DevOps-Engineer|devops-engineer]] · **From tier:** T3 · **ISO 29110:** Product Operation Guide + Maintenance Documentation
 > Written for whoever is on call at 3 a.m., human or agent. Commands, not prose.
 
 ## 1. Service overview and how to operate

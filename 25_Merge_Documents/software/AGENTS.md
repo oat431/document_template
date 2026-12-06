@@ -5,7 +5,8 @@ kit_chapter: S4
 kit_file: AGENTS
 catalog_sections: "§1 run, build, test"
 from_tier: 1
-owner_persona: full-stack-developer
+owner_persona: tech-lead
+reviewer_persona: [software-architect]
 reads: []
 expands_into: [README-Developer-Guide, Build-Scripts]
 created: 2026-12-06
@@ -15,7 +16,7 @@ tags: [kit-template, s4, agents, construction]
 # AGENTS.md — [Project Name]
 
 > **Copy to the repository root.** This is the first file every agent reads, so keep it under about 150 lines. Detailed rules live in `docs/software/construction/` and are linked below.
-> **Owner:** full-stack-developer · **From tier:** T1
+> **Owner:** [[R06-Tech-Lead|tech-lead]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T1
 > *Expands into:* [[README-Developer-Guide]], [[Build-Scripts]]
 
 ## Project
@@ -48,7 +49,7 @@ tags: [kit-template, s4, agents, construction]
 
 ## Rules for agents
 
-1. One agent owns one file at a time: a feature file (`*-NN-*`) or an index (`*-00-*`). Edit only the files your persona owns (see each file's `owner_persona`). Raise questions in the feature's SRS-NN §6, or in [[SRS-00-Overview]] §6 if they cross features.
+1. One agent owns one file at a time: a feature file (`*-NN-*`) or an index (`*-00-*`). Edit only the files your position owns (see each file's `owner_persona` and `docs/roles/`). Raise questions in the feature's SRS-NN §6, or in [[SRS-00-Overview]] §6 if they cross features.
 2. Follow [[CON-01-Conventions]] and [[CON-02-Git-Workflow]].
 3. A story is done only when the DoD in [[SRS-00-Overview]] §5 (plus the feature's SRS-NN §5) is met.
 4. Record decisions as ADRs in `docs/software/adr/`.

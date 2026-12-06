@@ -8,8 +8,8 @@ kit_unit: feature
 unit_id: "F-[NN]"
 catalog_sections: "§2, §3, §4 additions, §5, §6 additions, §7, §9, §10, §11"
 from_tier: 2
-owner_persona: product-owner
-reviewer_persona: qa-engineer
+owner_persona: business-analyst
+reviewer_persona: [product-manager, qa-lead]
 reads: [SRS-00-Overview, B1-Product-Brief]
 expands_into: [Stakeholder-Needs-Document, Elicitation-Results-Confirmed, Elicitation-Results-Unconfirmed, User-Stories, Business-Requirements, Acceptance-Criteria, Decision-Tables-Trees, Activity-Diagrams, Nonfunctional-Requirements-Catalog, Definition-of-done, Assumption-Log, Use-Case-Specifications, Business-Requirements-Document]
 project_name: "[Project Name]"
@@ -23,7 +23,7 @@ tags: [kit-template, s1, srs, feature]
 # SRS-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `SRS-[NN]-[Feature-Name].md`, one per feature, and list it in [[SRS-00-Overview]].
-> **Owner:** product-owner (qa-engineer reviews testability) · **From tier:** T2
+> **Owner:** [[R03-Business-Analyst|business-analyst]] · **Reviewers:** [[R01-Product-Manager|product-manager]], [[R10-QA-Lead|qa-lead]] · **From tier:** T2
 > **This file is the complete requirement for F-[NN].** Delete sections tagged above your tier.
 
 | Field | Value |

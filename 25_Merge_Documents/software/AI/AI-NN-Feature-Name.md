@@ -8,7 +8,8 @@ kit_unit: feature
 unit_id: "F-[NN]"
 catalog_sections: "§1–§7 for one AI feature"
 from_tier: 2
-owner_persona: llmops
+owner_persona: ml-engineer
+reviewer_persona: [security-engineer]
 reads: [SRS-NN-Feature-Name, AI-00-Overview]
 expands_into: []
 layer1_gap: true
@@ -23,7 +24,7 @@ tags: [kit-template, s9, ai, feature]
 # AI-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `AI-[NN]-[Feature-Name].md` (same NN as the SRS) and list it in [[AI-00-Overview]].
-> **Owner:** llmops · **From tier:** T2 (§1–3) · T3 (§4) · T4 (§5–7) · T5 (§8)
+> **Owner:** [[R09-ML-LLMOps-Engineer|ml-engineer]] · **Reviewers:** [[R12-Security-Engineer|security-engineer]] · **From tier:** T2 (§1–3) · T3 (§4) · T4 (§5–7) · T5 (§8)
 > **This file is the complete AI spec for F-[NN].**
 
 ## 1. What the model does

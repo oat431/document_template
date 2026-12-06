@@ -6,7 +6,8 @@ kit_file: AI-00
 kit_role: index
 catalog_sections: "index + project-wide: provider policy, global guardrails, data and privacy, budgets, monitoring, ISO/IEC 42001 (T6)"
 from_tier: 2
-owner_persona: llmops
+owner_persona: ml-engineer
+reviewer_persona: [software-architect]
 reads: [SRS-00-Overview, B4-Privacy-and-Compliance]
 expands_into: []
 layer1_gap: true
@@ -20,7 +21,7 @@ tags: [kit-template, s9, ai, index]
 
 # AI-00 · AI Overview — [Project Name]
 
-> **Owner:** llmops · **From tier:** T2, **only when the product has an LLM/ML feature**
+> **Owner:** [[R09-ML-LLMOps-Engineer|ml-engineer]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T2, **only when the product has an LLM/ML feature**
 > **How this folder works:** each AI feature has a **complete AI spec** in `AI-NN-<Feature-Name>.md` ([[AI-NN-Feature-Name]] is the template), with the same `NN` as its SRS. This file holds the rules shared by all AI features.
 > ⚠️ No Layer 1 template exists for this chapter yet.
 

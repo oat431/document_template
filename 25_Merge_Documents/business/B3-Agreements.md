@@ -3,7 +3,8 @@ title: "B3 Agreements"
 document_type: Kit Template
 kit_chapter: B3
 from_tier: 3
-owner_persona: product-owner
+owner_persona: project-manager
+reviewer_persona: [compliance-officer]
 reads: [B1-Product-Brief, B2-Project-Plan]
 expands_into: [Procurement-Statement-of-Work, Bid-Documents, Contract-Agreement, Sourcing-Strategy-Plan]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, b3, agreements, sow]
 
 # B3 · Agreements — [Project Name]
 
-> **Owner:** product-owner · **From tier:** T3 `client` (§1) · T4 `client` (§1–3) · T4 any context that depends on paid SaaS (§3)
+> **Owner:** [[R02-Project-Manager|project-manager]] · **Reviewers:** [[R13-Privacy-and-Compliance-Officer|compliance-officer]] · **From tier:** T3 `client` (§1) · T4 `client` (§1–3) · T4 any context that depends on paid SaaS (§3)
 > **Two directions:** §1–2 = we are the **supplier** (software-house work). §3 = we are the **buyer** (SaaS and vendors we depend on).
 > This file summarizes and links. The signed contract stays in [document storage location].
 

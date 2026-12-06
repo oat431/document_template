@@ -7,6 +7,7 @@ kit_role: index
 catalog_sections: "index + system-wide: §1 system threat model, §3 authN/authZ, §4 secrets and encryption, §5 policy, §6 architecture, §8 SSDLC, §9 vulnerability management"
 from_tier: 4
 owner_persona: security-engineer
+reviewer_persona: [software-architect]
 reads: [SDD-00-Overview, B4-Privacy-and-Compliance]
 expands_into: [Security-Policy, Security-Plan, Threat-Model, Authentication-Standard, Access-Control-Policy, Data-Encryption-Standards, Security-Architecture, Network-Security-Architecture, SSDLC-Process-Documentation, DevSecOps-Pipeline-Configuration, Vulnerability-Management-Report]
 project_name: "[Project Name]"
@@ -19,7 +20,7 @@ tags: [kit-template, s7, security, index]
 
 # SEC-00 · Security Overview — [Project Name]
 
-> **Owner:** security-engineer · **From tier:** T4 · **Baseline:** OWASP ASVS level [1 / 2] · ISO 27001 controls (lite)
+> **Owner:** [[R12-Security-Engineer|security-engineer]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T4 · **Baseline:** OWASP ASVS level [1 / 2] · ISO 27001 controls (lite)
 > **How this folder works:** this file holds **system-wide** security. A feature that touches auth, money, personal data, file upload or external input gets a **complete security analysis** in `SEC-NN-<Feature-Name>.md` ([[SEC-NN-Feature-Name]] is the template), with the same `NN` as its SRS. Other features need no SEC file.
 
 ## 1. Feature security index

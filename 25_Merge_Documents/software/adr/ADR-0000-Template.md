@@ -5,7 +5,8 @@ kit_chapter: S2a
 kit_file: ADR-0000
 catalog_sections: "§1 decision record, §2 options (T5+)"
 from_tier: 2
-owner_persona: full-stack-developer
+owner_persona: software-architect
+reviewer_persona: [tech-lead]
 reads: []
 expands_into: [Architecture-Decision-Records, Decision-Records, Design-Rationale, Design-Options, Trade-Study-Reports]
 created: 2026-12-06

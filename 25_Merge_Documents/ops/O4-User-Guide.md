@@ -3,7 +3,8 @@ title: "O4 User Guide"
 document_type: Kit Template
 kit_chapter: O4
 from_tier: 3
-owner_persona: full-stack-developer
+owner_persona: technical-writer
+reviewer_persona: [ux-designer]
 reads: [SRS-NN-Feature-Name, UX-NN-Feature-Name]
 expands_into: []
 layer1_gap: true
@@ -17,7 +18,7 @@ tags: [kit-template, o4, user-guide]
 
 # O4 · User Guide — [Project Name]
 
-> **Owner:** full-stack-developer · **From tier:** T3, when users are non-technical · **ISO 29110:** User Documentation
+> **Owner:** [[R17-Technical-Writer|technical-writer]] · **Reviewers:** [[R05-UX-UI-Designer|ux-designer]] · **From tier:** T3, when users are non-technical · **ISO 29110:** User Documentation
 > ⚠️ No Layer 1 template exists yet. Write for the user, not the developer. Publish where users will find it: [help site / in-app].
 
 ## 1. Getting started

@@ -6,7 +6,8 @@ kit_file: UX-00
 kit_role: index
 catalog_sections: "index + project-wide: §1 personas, §2 IA, §5 style and components, §6 global a11y rules, §8 research"
 from_tier: 3
-owner_persona: ui-ux-designer
+owner_persona: ux-designer
+reviewer_persona: [product-manager]
 reads: [B1-Product-Brief, SRS-00-Overview]
 expands_into: [User-Personas, Sitemap, Information-Architecture, Style-Guide, Component-Library, Design-Specifications, Accessibility-Audit, User-Interview-Script, User-Research-Report]
 figma_file: "[Figma file URL]"
@@ -20,7 +21,7 @@ tags: [kit-template, s3, ux, index]
 
 # UX-00 · Overview — [Project Name]
 
-> **Owner:** ui-ux-designer · **From tier:** T3 (when the project has a UI)
+> **Owner:** [[R05-UX-UI-Designer|ux-designer]] · **Reviewers:** [[R01-Product-Manager|product-manager]] · **From tier:** T3 (when the project has a UI)
 > **How this folder works:** this file lists every feature's UX doc and holds what is **shared across features**: personas, sitemap, style, components. Each feature has a **complete UX spec** in `UX-NN-<Feature-Name>.md` ([[UX-NN-Feature-Name]] is the template), with the same `NN` as its SRS.
 > **Figma is the source of truth for visuals**, maintained by the ui-ux fleet through the FigCraft MCP connection. Markdown holds the spec and frame links. Frames are named `SCR-[NN].[n] / [state]`.
 

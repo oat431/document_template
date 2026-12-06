@@ -4,6 +4,7 @@ document_type: Kit Template
 kit_chapter: O3
 from_tier: 3
 owner_persona: devops-engineer
+reviewer_persona: [project-manager]
 reads: [B3-Agreements, SRS-00-Overview]
 expands_into: [Change-Request, Requirements-Change-Assessment, Change-Log, Maintenance-Log-Change-History, Change-Requests, Requirements-Change-Log, Modification-Request, Impact-Analysis-Report, Technical-Debt-Register]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, o3, changelog, change-control]
 
 # O3 · Change and Maintenance Log — [Project Name]
 
-> **Owner:** devops-engineer (product-owner approves scope changes) · **From tier:** T3 · **ISO 29110:** Change Request + Correction Register
+> **Owner:** [[R15-DevOps-Engineer|devops-engineer]] · **Reviewers:** [[R02-Project-Manager|project-manager]] · **From tier:** T3 · **ISO 29110:** Change Request + Correction Register
 > Individual change requests live in the **tracker** (label `[change-request]`). This file holds the policy, the changelog and summaries.
 
 ## 1. Change policy
@@ -24,8 +25,8 @@ tags: [kit-template, o3, changelog, change-control]
 | Step | Who | Rule |
 |---|---|---|
 | Raise | anyone / client | [tracker issue with template] |
-| Assess | [persona] | impact on scope, schedule, cost, requirements (§4) |
-| Approve | product-owner · `client`: client sponsor | [threshold for client approval / extra cost] |
+| Assess | [position] | impact on scope, schedule, cost, requirements (§4) |
+| Approve | project-manager (scope changes: + product-manager) · `client`: client sponsor | [threshold for client approval / extra cost] |
 | Implement | [ ] | update SRS / SDD / tests in the same PR |
 
 *Expands into:* [[Change-Request]], [[Requirements-Change-Assessment]]

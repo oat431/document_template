@@ -84,7 +84,7 @@ Example: T4 with 5 features, 2 of them sensitive, and 3 releases gives 18 + 15 +
 | `kit_unit` / `unit_id` | What one file stands for (feature / release / pipeline) and its ID (F-NN, vX.Y.Z, DP-NN) |
 | `catalog_sections` | Which chapter sections (§n) the file carries |
 | `from_tier` | Lowest tier that uses this file |
-| `owner_persona` / `reviewer_persona` | Who edits / who reviews |
+| `owner_persona` / `reviewer_persona` | Who edits / who reviews: a position slug from [[R00-Roles-Index]] |
 | `reads` | Inputs to read first. This gives the dependency order: SRS-NN → SDD-NN + UX-NN → TP-NN → SEC-NN → TR-NN |
 | `expands_into` | Layer 1 templates to use when a section outgrows the file |
 | `layer1_gap` | `true` when no Layer 1 template exists yet (AI, User Guide) |
@@ -92,24 +92,37 @@ Example: T4 with 5 features, 2 of them sensitive, and 3 releases gives 18 + 15 +
 **Swarm rules**
 
 1. One agent owns one file at a time: one feature file or one index.
-2. Per feature, the order is SRS-NN (product-owner) → SDD-NN (full-stack) and UX-NN (ui-ux) in parallel → TP-NN (qa) → SEC-NN (security, if sensitive). Each step starts once its `reads` are at least `Review`.
+2. Per feature, the order is SRS-NN (business-analyst) → SDD-NN (software-engineer) and UX-NN (ux-designer) in parallel → TP-NN (qa-engineer) → SEC-NN (security-engineer, if sensitive). Each step starts once its `reads` are at least `Review`.
 3. Index files (`-00-`) change rarely. Their owner updates the index rows when a unit file is added.
 4. Questions go in the feature's SRS-NN §6, or in SRS-00 §6 if they cross features.
 5. IDs carry the feature number: `US-03.2`, `AC-03.2.1`, `TC-03.4`, `SCR-03.1`, `SEC-R-03.1`. That makes traceability readable in TR-NN §2.
 
 ## UX and Figma
 
-Figma is the **source of truth for visuals**, maintained by the ui-ux fleet through the FigCraft MCP connection. UX-00 holds the shared parts (personas, sitemap, style, components). Each UX-NN holds one feature's flows, screens, states and Figma frame links. Frames are named `SCR-[NN].[n] / [state]`.
+Figma is the **source of truth for visuals**, maintained by the ux-designer through the FigCraft MCP connection. UX-00 holds the shared parts (personas, sitemap, style, components). Each UX-NN holds one feature's flows, screens, states and Figma frame links. Frames are named `SCR-[NN].[n] / [state]`.
 
-## Persona ownership
+## Position ownership
 
-| Persona | Owns |
-|---|---|
-| product-owner | B1, B2, B3, B5, SRS-00, SRS-NN, G3 |
-| full-stack-developer | AGENTS.md, CON-01–04, SDD-00, SDD-NN, ADRs, O4 |
-| ui-ux-designer | UX-00, UX-NN (and Figma) |
-| qa-engineer | TP-00, TP-NN, TR-00, TR-NN, G1, G2 |
-| security-engineer | B4, CON-05, SEC-00, SEC-NN |
-| devops-engineer | CON-06, SDD-00 §6, O1, O2, O3 |
-| data-engineer | DATA-00, DATA-NN |
-| llmops | AI-00, AI-NN |
+Every file has one owner position and one or more reviewers. Positions are grouped into five fleets (manager, designer, worker, auditor, operator), one folder each under `roles/`. Start at [[R00-Roles-Index]].
+
+| Fleet | Position | Owns |
+|---|---|---|
+| manager | product-manager | B1 |
+| manager | project-manager | B2, B3, B5 |
+| designer | business-analyst | SRS-00, SRS-NN |
+| designer | software-architect | SDD-00, ADRs |
+| designer | ux-designer | UX-00, UX-NN (and Figma) |
+| worker | tech-lead | AGENTS.md, CON-01–04 |
+| worker | software-engineer | SDD-NN |
+| worker | data-engineer | DATA-00, DATA-NN |
+| worker | ml-engineer | AI-00, AI-NN |
+| auditor | qa-lead | TP-00, TR-00, TR-NN, G1 |
+| auditor | qa-engineer | TP-NN |
+| auditor | security-engineer | CON-05, SEC-00, SEC-NN |
+| auditor | compliance-officer | B4, G3 |
+| auditor | safety-engineer | G2 (T7) |
+| operator | devops-engineer | CON-06, SDD-00 §6, O1, O3 |
+| operator | site-reliability-engineer | O2 |
+| operator | technical-writer | O4 |
+
+At small tiers one agent wears several positions; see the hats table in [[R00-Roles-Index]].

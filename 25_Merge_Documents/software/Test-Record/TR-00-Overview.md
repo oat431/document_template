@@ -6,7 +6,8 @@ kit_file: TR-00
 kit_role: index
 catalog_sections: "index + standing rules: §3 defect severity, §5 scan thresholds, §2 traceability totals"
 from_tier: 4
-owner_persona: qa-engineer
+owner_persona: qa-lead
+reviewer_persona: [project-manager]
 reads: [TP-00-Strategy]
 expands_into: [Defect-Log-Metrics, Static-Analysis-Reports]
 project_name: "[Project Name]"
@@ -19,7 +20,7 @@ tags: [kit-template, s6, test-record, index]
 
 # TR-00 · Test Record Overview — [Project Name]
 
-> **Owner:** qa-engineer · **From tier:** T4 · **ISO 29110:** Test Report + Traceability Record + V&V results
+> **Owner:** [[R10-QA-Lead|qa-lead]] · **Reviewers:** [[R02-Project-Manager|project-manager]] · **From tier:** T4 · **ISO 29110:** Test Report + Traceability Record + V&V results
 > **How this folder works:** the unit here is a **release**, not a feature. Each release has one **complete test record** in `TR-NN-Release-vX-Y-Z.md` ([[TR-NN-Release]] is the template). `NN` is the release sequence (01, 02, …). This file lists the releases and holds the standing rules.
 
 ## 1. Release index

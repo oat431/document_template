@@ -4,6 +4,7 @@ document_type: Kit Template
 kit_chapter: O1
 from_tier: 3
 owner_persona: devops-engineer
+reviewer_persona: [site-reliability-engineer]
 reads: [SDD-00-Overview, CON-06-Environments-and-Config, TR-00-Overview]
 expands_into: [CI-CD-Pipeline-Configuration, Deployment-Plan, Rollback-Plan, Release-Notes, Version-Description-Document, Baseline-Records, Transition-Plan, Implementation-Plan, Infrastructure-as-Code, Container-Configurations, Enterprise-Readiness-Assessment]
 project_name: "[Project Name]"
@@ -16,7 +17,7 @@ tags: [kit-template, o1, release, deployment]
 
 # O1 · Release and Deployment — [Project Name]
 
-> **Owner:** devops-engineer · **From tier:** T3 · **ISO 29110:** Software Configuration (release)
+> **Owner:** [[R15-DevOps-Engineer|devops-engineer]] · **Reviewers:** [[R16-Site-Reliability-Engineer|site-reliability-engineer]] · **From tier:** T3 · **ISO 29110:** Software Configuration (release)
 
 ## 1. CI/CD pipeline
 

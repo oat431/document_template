@@ -9,6 +9,7 @@ unit_id: "DP-[NN]"
 catalog_sections: "§2, §3, §4, §5 model, §7"
 from_tier: 4
 owner_persona: data-engineer
+reviewer_persona: [compliance-officer]
 reads: [DATA-00-Overview]
 expands_into: [ETL-ELT-Specification, Data-Replication-Synchronization-Spec, Data-Quality-Rules, Data-Quality-Strategy, Data-Cleansing-Specification, Data-Lineage-Documentation, Data-Catalog, Dimensional-Model, Data-Profiling-Report, Data-Quality-Issue-Log, Data-Quality-Scorecard]
 project_name: "[Project Name]"
@@ -22,7 +23,7 @@ tags: [kit-template, s8, data, pipeline]
 # DATA-[NN] · [Pipeline Name] — [Project Name]
 
 > **Copy as** `DATA-[NN]-[Pipeline-Name].md` and list it in [[DATA-00-Overview]].
-> **Owner:** data-engineer · **From tier:** T4
+> **Owner:** [[R08-Data-Engineer|data-engineer]] · **Reviewers:** [[R13-Privacy-and-Compliance-Officer|compliance-officer]] · **From tier:** T4
 > **This file is the complete spec for one pipeline / data product.**
 
 ## 1. Purpose and flow

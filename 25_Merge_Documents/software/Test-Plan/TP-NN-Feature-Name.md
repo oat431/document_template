@@ -9,6 +9,7 @@ unit_id: "F-[NN]"
 catalog_sections: "§2, §3 tags, §4 feature data, §6"
 from_tier: 4
 owner_persona: qa-engineer
+reviewer_persona: [qa-lead]
 reads: [SRS-NN-Feature-Name, SDD-NN-Feature-Name, TP-00-Strategy]
 expands_into: [Test-Cases, Test-Suite, Test-Scripts-Automated, Integration-Plan-Reports]
 project_name: "[Project Name]"
@@ -22,7 +23,7 @@ tags: [kit-template, s5, test-plan, feature]
 # TP-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `TP-[NN]-[Feature-Name].md` (same NN as the SRS) and list it in [[TP-00-Strategy]].
-> **Owner:** qa-engineer · **From tier:** T4
+> **Owner:** [[R11-QA-Engineer|qa-engineer]] · **Reviewers:** [[R10-QA-Lead|qa-lead]] · **From tier:** T4
 > **This file is the complete test plan for F-[NN].** Strategy and gates come from TP-00.
 
 | Field | Value |

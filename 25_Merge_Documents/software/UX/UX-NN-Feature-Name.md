@@ -8,7 +8,8 @@ kit_unit: feature
 unit_id: "F-[NN]"
 catalog_sections: "§1 journey, §3, §4, §6 feature specifics, §7, §9"
 from_tier: 3
-owner_persona: ui-ux-designer
+owner_persona: ux-designer
+reviewer_persona: [business-analyst]
 reads: [SRS-NN-Feature-Name, UX-00-Overview]
 expands_into: [Journey-Map, User-Flows, UI-Mockups, State-Variations, Error-State-Specifications, Empty-State-Designs, Responsive-Specifications, Responsive-Behavior-Spec, Interactive-Prototype, Prototypes, Usability-Test-Plan, Usability-Test-Report, Asset-Export-Package, Analytics-Dashboard-Spec]
 figma_page: "[Figma page / frame URL for this feature]"
@@ -23,7 +24,7 @@ tags: [kit-template, s3, ux, feature]
 # UX-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `UX-[NN]-[Feature-Name].md` (same NN as the SRS) and list it in [[UX-00-Overview]].
-> **Owner:** ui-ux-designer · **From tier:** T3 (§1–2) · T4 (all)
+> **Owner:** [[R05-UX-UI-Designer|ux-designer]] · **Reviewers:** [[R03-Business-Analyst|business-analyst]] · **From tier:** T3 (§1–2) · T4 (all)
 > **This file is the complete UX spec for F-[NN].** Visuals are in Figma: [page link].
 
 | Field | Value |

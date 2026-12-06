@@ -5,7 +5,8 @@ kit_chapter: S4
 kit_file: CON-02
 catalog_sections: "§4"
 from_tier: 2
-owner_persona: full-stack-developer
+owner_persona: tech-lead
+reviewer_persona: [devops-engineer]
 reads: [AGENTS]
 expands_into: [Commit-Messages-Changelog, SCMP]
 project_name: "[Project Name]"
@@ -18,7 +19,7 @@ tags: [kit-template, s4, construction]
 
 # CON-02 · Git Workflow — [Project Name]
 
-> **Owner:** full-stack-developer · **From tier:** T2 · **Entry:** [[AGENTS]]
+> **Owner:** [[R06-Tech-Lead|tech-lead]] · **Reviewers:** [[R15-DevOps-Engineer|devops-engineer]] · **From tier:** T2 · **Entry:** [[AGENTS]]
 > *Expands into:* [[Commit-Messages-Changelog]], [[SCMP]]
 
 | Topic | Rule |

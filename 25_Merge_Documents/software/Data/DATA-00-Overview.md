@@ -7,6 +7,7 @@ kit_role: index
 catalog_sections: "index + project-wide: §1 architecture, §5 modeling standards, §6 report catalog, §8 models, §9 governance"
 from_tier: 4
 owner_persona: data-engineer
+reviewer_persona: [software-architect]
 reads: [SDD-00-Overview, B4-Privacy-and-Compliance]
 expands_into: [Data-Architecture-Blueprint, Data-Integration-Architecture, Data-Modeling-Standards, Data-Standards, Data-Model-Review-Records, Report-Dashboard-Catalog, Content-Classification-Taxonomy, Reference-Data-Catalog, Conceptual-Data-Model-CDM, Logical-Data-Model-LDM, Physical-Data-Model-PDM, Data-Model-Scorecard, Data-Governance-Charter, Data-Governance-Operating-Framework, Data-Governance-Strategy, Data-Policy, Data-Stewardship-Assignment, Analytics-Governance-Policy, Data-Interface-Agreement-DIA, Data-Technology-Roadmap]
 project_name: "[Project Name]"
@@ -19,7 +20,7 @@ tags: [kit-template, s8, data, index]
 
 # DATA-00 · Data Overview — [Project Name]
 
-> **Owner:** data-engineer · **From tier:** T4, **only when data-intensive** (pipelines, analytics, several sources). A plain CRUD app keeps its data model in [[SDD-00-Overview]] §3 and skips this folder.
+> **Owner:** [[R08-Data-Engineer|data-engineer]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T4, **only when data-intensive** (pipelines, analytics, several sources). A plain CRUD app keeps its data model in [[SDD-00-Overview]] §3 and skips this folder.
 > **How this folder works:** the unit is a **pipeline / data product**, not a feature. Each one has a **complete spec** in `DATA-NN-<Pipeline-Name>.md` ([[DATA-NN-Pipeline-Name]] is the template). This file holds the landscape, standards and governance.
 
 ## 1. Pipeline index

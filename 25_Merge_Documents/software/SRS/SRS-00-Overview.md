@@ -6,7 +6,8 @@ kit_file: SRS-00
 kit_role: index
 catalog_sections: "index + project-wide: §1 glossary, §4 DoD baseline, §6 NFR baseline, §8 ID scheme"
 from_tier: 2
-owner_persona: product-owner
+owner_persona: business-analyst
+reviewer_persona: [product-manager]
 reads: [B1-Product-Brief]
 expands_into: [Software-Requirements-Specification, Business-Glossary, Definition-of-done, Nonfunctional-Requirements-Catalog]
 project_name: "[Project Name]"
@@ -19,7 +20,7 @@ tags: [kit-template, s1, srs, index]
 
 # SRS-00 · Overview — [Project Name]
 
-> **Owner:** product-owner · **From tier:** T2 · **ISO 29110:** Requirements Specification · **ISO/IEC/IEEE 29148**
+> **Owner:** [[R03-Business-Analyst|business-analyst]] · **Reviewers:** [[R01-Product-Manager|product-manager]] · **From tier:** T2 · **ISO 29110:** Requirements Specification · **ISO/IEC/IEEE 29148**
 > **How this folder works:** this file lists every feature. Each feature has its own **complete SRS** in `SRS-NN-<Feature-Name>.md` ([[SRS-NN-Feature-Name]] is the template). Only rules that apply to *all* features live here.
 > **Same number everywhere:** feature `F-NN` keeps the same `NN` across folders: `SRS-NN`, `SDD-NN`, `UX-NN`, `TP-NN`, `SEC-NN`, `AI-NN`.
 
@@ -83,7 +84,7 @@ Feature-specific questions go in that feature's SRS-NN §6. Any agent may add a 
 
 | ID | Question | Raised by | Blocks | Answer | Closed |
 |---|---|---|---|---|---|
-| Q-G.[n] | [question] | [persona] | [F-NN / file] | [answer] | [YYYY-MM-DD] |
+| Q-G.[n] | [question] | [position] | [F-NN / file] | [answer] | [YYYY-MM-DD] |
 
 ## Document history
 

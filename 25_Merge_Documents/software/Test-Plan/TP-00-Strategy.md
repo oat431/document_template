@@ -6,7 +6,8 @@ kit_file: TP-00
 kit_role: index
 catalog_sections: "index + project-wide: §1 strategy, §3 regression policy, §4 test-data rules, §5 V&V plan, §7 TDD and test doubles"
 from_tier: 3
-owner_persona: qa-engineer
+owner_persona: qa-lead
+reviewer_persona: [tech-lead]
 reads: [SRS-00-Overview]
 expands_into: [Test-Strategy, Test-Plan, Regression-Test-Suite, Test-Data, Verification-Plan, Validation-Plan, VandV-Plan, TDD-Test-Cases, Mock-Stub-Driver-Specifications]
 project_name: "[Project Name]"
@@ -19,7 +20,7 @@ tags: [kit-template, s5, test-plan, index]
 
 # TP-00 · Test Strategy — [Project Name]
 
-> **Owner:** qa-engineer · **From tier:** T3 · **ISO 29110:** Test Cases and Test Procedures · **ISO/IEC/IEEE 29119**
+> **Owner:** [[R10-QA-Lead|qa-lead]] · **Reviewers:** [[R06-Tech-Lead|tech-lead]] · **From tier:** T3 · **ISO 29110:** Test Cases and Test Procedures · **ISO/IEC/IEEE 29119**
 > **How this folder works:** this file holds the strategy for the whole project. Each feature gets a **complete test plan** in `TP-NN-<Feature-Name>.md` ([[TP-NN-Feature-Name]] is the template, from T4), with the same `NN` as its SRS.
 
 ## 1. Test plan index · T4+
@@ -32,10 +33,10 @@ tags: [kit-template, s5, test-plan, index]
 
 | Level | Covers | Tool | Written by | Runs in | Target |
 |---|---|---|---|---|---|
-| Unit | [ ] | [ ] | full-stack-developer | every PR | [coverage N %] |
-| Integration | [API + DB] | [ ] | full-stack-developer | every PR | [ ] |
+| Unit | [ ] | [ ] | software-engineer | every PR | [coverage N %] |
+| Integration | [API + DB] | [ ] | software-engineer | every PR | [ ] |
 | End-to-end | [critical flows] | [ ] | qa-engineer | main / nightly | [ ] |
-| Non-functional | [load, a11y, security] | [ ] | qa / security | before release | [NFR targets] |
+| Non-functional | [load, a11y, security] | [ ] | qa-engineer / security-engineer | before release | [NFR targets] |
 | UAT · `client` | acceptance | manual | client + qa | per milestone | all AC |
 
 ## 3. Quality gates

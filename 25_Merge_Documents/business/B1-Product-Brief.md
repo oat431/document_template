@@ -3,7 +3,8 @@ title: "B1 Product Brief"
 document_type: Kit Template
 kit_chapter: B1
 from_tier: 1
-owner_persona: product-owner
+owner_persona: product-manager
+reviewer_persona: [project-manager]
 reads: []
 expands_into: [Product-Brief, Measurement-Plan, Tailoring-Justification, Stakeholder-Analysis, Stakeholder-Register, Solution-Scope, Project-Scope-Statement, Business-Objectives, Project-Charter, Potential-Value, Business-Case, Market-Analysis-Technology-Assessment, Current-State-Description, Future-State-Description, Gap-Analysis, Solution-Recommendation, Feasibility-Study, Concept-of-Operations]
 project_name: "[Project Name]"
@@ -18,7 +19,7 @@ tags: [kit-template, b1, product-brief]
 
 # B1 · Product Brief — [Project Name]
 
-> **Owner:** product-owner · **From tier:** T1 · **ISO 29110:** Statement of Work input
+> **Owner:** [[R01-Product-Manager|product-manager]] · **Reviewers:** [[R02-Project-Manager|project-manager]] · **From tier:** T1 · **ISO 29110:** Statement of Work input
 > **Reads as:** `product` → Brief + Roadmap · `client` → Proposal · `internal` → Charter
 > **Rule:** delete every section whose tier tag is above your tier. A section that grows past a page belongs in its *expands into* template.
 

@@ -8,7 +8,8 @@ kit_unit: feature
 unit_id: "F-[NN]"
 catalog_sections: "§2 changes, §3, §4, §6, §7 feature, §9, §10 + deployment impact"
 from_tier: 4
-owner_persona: full-stack-developer
+owner_persona: software-engineer
+reviewer_persona: [software-architect]
 reads: [SRS-NN-Feature-Name, SDD-00-Overview, UX-NN-Feature-Name]
 expands_into: [High-Level-Design, API-Data-Contract, Sequence-Diagrams, Data-Flow-Diagram, Low-Level-Design, Class-Diagrams, State-Diagrams, Component-Diagrams, Module-Views, Design-Review-Records, Activity-Diagrams-Design, Communication-Diagrams, Pseudocode-PDL, CRC-Cards, Design-Pattern-Catalog]
 project_name: "[Project Name]"
@@ -22,7 +23,7 @@ tags: [kit-template, s2, sdd, feature]
 # SDD-[NN] · [Feature Name] — [Project Name]
 
 > **Copy as** `SDD-[NN]-[Feature-Name].md` (same NN as the SRS) and list it in [[SDD-00-Overview]].
-> **Owner:** full-stack-developer · **From tier:** T4
+> **Owner:** [[R07-Software-Engineer|software-engineer]] · **Reviewers:** [[R04-Software-Architect|software-architect]] · **From tier:** T4
 > **This file is the complete design for F-[NN].** System-wide architecture stays in SDD-00.
 
 | Field | Value |
